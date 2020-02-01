@@ -1,4 +1,3 @@
-Team 12
 ## Members
 * **Jake Goldman**: Team Leader
 * **Sunny Das**: Wildcard
