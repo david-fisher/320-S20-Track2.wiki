@@ -2,8 +2,8 @@
 * **Jake Goldman**: Team Leader
 * **Sunny Das**: Wildcard
 * **Britney Muth**: Secretary
-* **Cody Hoang**: Integration Liason
-* **Kathleen Giang**: Customer Liason
+* **Cody Hoang**: Integration Liaison
+* **Kathleen Giang**: Customer Liaison
 
 **Project Manager**: Veronica Gusev
 
