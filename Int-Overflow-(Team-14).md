@@ -4,6 +4,6 @@ Team leader – Zane Ohlenbusch - zaneooh
 
 Integration – Mitchell Terpstra - mjterpstra 
 
-Customer – Yao Sheng Xu – YS-XU 
+Customer – Yaosheng Xu – YS-XU 
 
 Secretary – Drew Rubin - DrewRubin 
