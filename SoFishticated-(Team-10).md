@@ -1,4 +1,4 @@
-###  *Project Manager - Zach Schaffer
+### Project Manager - Zach Schaffer
 
 ## Members:
 
