@@ -1,6 +1,6 @@
-===*Project Manager - Zach Schaffer
+###  *Project Manager - Zach Schaffer
 
-== Members:
+## Members:
 
    Team Leader - Caleb Coffin
 
