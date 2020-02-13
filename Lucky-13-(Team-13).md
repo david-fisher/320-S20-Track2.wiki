@@ -1,8 +1,8 @@
-Front End team for Integration Track 2
+**Front End team for Integration Track 2**
 
-Jonathon Sigel - Customer Liaison - jsigel@umass.edu
-Jigar Patel - Integration Liaison - jigarpatel@umass.edu
-Jarrett Austin - Secretary - jmaustin@umass.edu
-Bruce Waters - Team Leader - blwaters@umass.edu
-Anushree Jana - Project Manager - ajana@umass.edu
+* **Jonathon Sigel** - _Customer Liaison_ - jsigel@umass.edu
+* **Jigar Patel** - _Integration Liaison_ - jigarpatel@umass.edu
+* **Jarrett Austin** - _Secretary_ - jmaustin@umass.edu
+* **Bruce Waters** - _Team Leader_ - blwaters@umass.edu
+* **Anushree Jana** - _Project Manager_ - ajana@umass.edu
 
