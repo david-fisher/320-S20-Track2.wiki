@@ -11,5 +11,5 @@
    Customer Liaison - Benjamin Hillard
 
 ###  Responsible for
-   Frontend# 
+   Frontend
 
