@@ -80,5 +80,11 @@ Therefore, we have decided to use Amazon Aurora as our database provider. Amazon
 
 Thanks to AWS’s strong platform and integration with AWS’s other services, the Amazon Aurora database would be highly scalable and expandable, helping us meet the Support Platform’s requirements as needed.
 
+### Endpoint Connection:
+We would like to use the Amazon API Gateway. With all of the Amazon services we are already making use of, the Amazon API Gateway will help us to connect our endpoints to and from our API calls, allowing us to easily and reliably make use of our APIs.
+
 ### Hosting:
 We would like to use AWS CloudFront to host our Support Platform. CloudFront will help us to efficiently This will be easily integrated with the other parts of our software. Lambda works well with CloudFront, and as another Amazon piece, CloudFront will have the same benefits in terms of scalability. 
+
+### Testing:
+We would like to use Cypress Testing for integration testing of our software. It has built-in screenshot functionality, automated testing functionality, and will help us debug our code much easier.
