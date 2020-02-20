@@ -87,4 +87,4 @@ We would like to use the Amazon API Gateway. With all of the Amazon services we 
 We would like to use AWS CloudFront to host our Support Platform. CloudFront will help us to efficiently This will be easily integrated with the other parts of our software. Lambda works well with CloudFront, and as another Amazon piece, CloudFront will have the same benefits in terms of scalability. 
 
 ### Testing:
-We would like to use Cypress Testing for integration testing of our software. It has built-in screenshot functionality, automated testing functionality, and will help us debug our code much easier.
+We would like to use Cypress Testing for integration testing of our software. It has built-in screenshot functionality, automated testing functionality, and will help us debug our code much easier. Cypress has an API, and is completely compatible with Angular.
