@@ -69,25 +69,44 @@ In this section we have laid out our technical choices for Trellis. We have deta
 ### Front End:
 We believe the priorities of this platform are web first, then mobile, but we also believe that it is important for our mobile app to be robust and up to the standard of quality and of course functionality of our web app. Our application is not excessively complex, and we believe that we have no need for excessive amounts of JavaScript code.
 
-For these reasons we have decided to choose Angular as our front end framework. We believe it will be easiest to get our mobile app off of the ground and then convert that to a mobile app with Angular using something like Cordova or NativeScript to convert to IOS, Android, or even Blackberry. Angular has its own CLI and is faster than AngularJS. Even if something like React is more popular and easier to learn, it might be good to learn something different, and with Angular we won’t have to deal with JSX. For all of these reasons we think Angular is a great fit for what we are trying to build.
+For these reasons we have decided to choose Angular as our front end framework. We believe it will be easiest to get our mobile app off of the ground and then convert that to a mobile app with Angular using NativeScript to convert to IOS and Android. Angular has its own CLI and is faster than AngularJS. Even if something like React is more popular and easier to learn, it might be good to learn something different, and with Angular we won’t have to deal with JSX. For all of these reasons we think Angular is a great fit for what we are trying to build.
 
 ### Back End:
 Our back end will mostly consist of getting different kinds of user information for the front end, as well as storing appointment, account, and rating information as it comes in.
 
 We believe that AWS Lambda will be a great choice for these back end abilities, as it is serverless, pay as you go, and can be written in Python, a very popular language and one that is useful to know. It also works well with Angular, so we should have no issues there. We also believe that we have no need for the overhead of managing our own servers, so using a serverless backend is very appealing.
 
+AWS Lambda is a pay only for what you use service, which makes it ideal for a steadily growing user base on the Trellis platform. There is a free tier that allows for 1 million free requests per month and 400,000 GB-seconds of compute time per month. Should Trellis become a longstanding project there are long term use plans that can cut cost by up to 17% if data usage is predictable. Amazon offers some useful example cases for pricing if Lamdas extend beyond the free tier. For example, a function that allocated 128MB of memory and executed 30 million times a month at 200ms each time would incur less than $12 a month in combined computing and request charges.
+
+Full pricing details for AWS Lambda can be found here:  https://aws.amazon.com/lambda/pricing/
+
 ### Database:
 Much of the Student Support Platform’s core functionality will revolve around matching together slices of user data, as students and supporters find each other and make appointments. This makes a relational database integral to the platform’s functionality, so we can perform deep and complex queries on the website’s data. This requirement precludes services like Google Firebase, which is not a relational database.
 
-Therefore, we have decided to use Amazon Aurora as our database provider. Amazon Aurora is a relation database service that brands itself as being faster and more efficient than the alternatives, and is compatible with numerous popular forms of SQL, including MySQL and PostgreSQL functionality.
+Therefore, we have decided to use Amazon Aurora as our database provider. Amazon Aurora is a relation database service that brands itself as being faster and more efficient than the alternatives, and is compatible with numerous popular forms of SQL. Specifically, we will be implementing it with MySQL, using the InnoDB database to maintain ACID (Atomicity Consistency Isolation Durability). A database with ACID properties can successfully handle many concurrent transactions without information being lost, calculated erroneously, or mistakenly written over, which is ideal for our use case. 
 
 Thanks to AWS’s strong platform and integration with AWS’s other services, the Amazon Aurora database would be highly scalable and expandable, helping us meet the Support Platform’s requirements as needed.
 
-### Endpoint Connection:
+The cost of Amazon Aurora is split across the cost of the database instance you are using and the various services it offers. Depending on the size and payment model for the database itself, pricing can vary for a MySQL enabled database. A small T3 database, for example, can cost $243 over the course of one year - plus charges for additional services. For example, storage is $0.10 per GB per month, and $0.20 per every million requests to the database. Additional fees can be incurred if one wishes to store backups.
+
+Full pricing information for the Aurora database can be found at:
+https://aws.amazon.com/rds/aurora/pricing/
+
+### Endpoints:
 We would like to use the Amazon API Gateway. With all of the Amazon services we are already making use of, the Amazon API Gateway will help us to connect our endpoints to and from our API calls, allowing us to easily and reliably make use of our APIs.
 
+The API Gateway, like many of Amazon’s services, has a pay structure that is flexible and includes a free tier.  The free tier includes one million HTTP API calls, REST API calls, and messages, and 750,000 connection minutes per month for up to 12 months.  If Trellis spills over one million calls the cost is one one dollar per million calls up to 300 million, which I do not anticipate going over.  Additionally, the API Gateway offers an optional caching function to speed up execution which starts at two cents an hour for 0.5 GB of caching memory to almost four dollars an hour for a ludicrous 237 GB of caching memory.  An example use case for cost given by Amazon that is called 25 times per minute to upload documents which on average are 4.5 MB in size would cost less than ten dollars a month.
+
+Full pricing documentation for the API Gateway can be found here: https://aws.amazon.com/api-gateway/pricing/
+
 ### Hosting:
-We would like to use AWS CloudFront to host our Support Platform. CloudFront will help us to efficiently This will be easily integrated with the other parts of our software. Lambda works well with CloudFront, and as another Amazon piece, CloudFront will have the same benefits in terms of scalability. 
+We would like to use AWS CloudFront to host our Support Platform. CloudFront will help us to efficiently This will be easily integrated with the other parts of our software. Lambda works well with CloudFront, and as another Amazon piece, CloudFront will have the same benefits in terms of scalability. CloudFront is priced on an on-demand scale which means it will cost more the more we use the platform. The first 10 TB will cost $0.085 per GB and if we somehow need more than that, it will cost $0.08 per GB for the next 40TB. This reduced pricing continues as more data storage is required.
+
+Full pricing information for AWS CloudFront can be found at:
+https://aws.amazon.com/cloudfront/pricing/
 
 ### Testing:
-We would like to use Cypress Testing for integration testing of our software. It has built-in screenshot functionality, automated testing functionality, and will help us debug our code much easier. Cypress has an API, and is completely compatible with Angular.
+We would like to use Cypress Testing for integration testing of our software. It has built-in screenshot functionality, automated testing functionality, and will help us debug our code much easier. Cypress has an API, and is completely compatible with Angular. The free version allows testing for only three users. For our track, there are 10 users which means we would need the tree version which is $199 per month. All these different versions include github integration and run tests in parallel. The upgraded version also includes more tests to be conducted.
+
+Full pricing information for Cypress can be found here:
+https://www.cypress.io/pricing/
