@@ -31,6 +31,20 @@ Frank has just gotten out of a tremendously useful appointment with a CICS advis
 ### Rating A Supporter:
 Hank goes to his appointment and finds it very enlightening. He wants to rate Lori highly as a result. He logs into the Support Platform, and opens up the menu in the top right. He selects Appointment History. At the top of the list is his most recent appointment. He selects Lori’s name, taking him to her Supporter Page. He is able to leave a rating, due to his appointment with her now being concluded. Lori has configured her profile to accept ratings out of 5; other rating types could include written comments or a binary “recommended/not recommended,” should the supporter desire such feedback.  There, he highlights the fifth star out of five, causing all five to light up gold. He selects this, and a prompt appears to ask him to confirm his rating. He accepts, and gives Lori a 5 star review.
 
+###Logging In
+Joe has had a satisfactory first experience with Trellis, and wants to return to book his first appointment. When he returns to the website, he finds that he is no longer logged in. He clicks the context-sensitive menu button in the top right, and finds the Log-In option. He enters his account credentials and presses the submit button. His credentials are correct, and is returned to the home page after a brief moment.
+
+###Viewing a Profile
+After seeing a user’s name, Andre wants to learn more about that user in particular. Andre clicks the person’s name, and is redirected with a page containing their full information. Whatever role the user holds, their name, and any other information they choose to publicly display (be it their university, degree, major.) Should it be a supporter, they can view their availability for appointments.
+
+###Changing Student Info
+Robert just bombed his 311 midterm and has decided that Compsci is not for him. He has changed majors to philosophy, and wants to update his account to reflect this. He logs onto Trellis after arriving at the home page. He goes to his own profile off the menu button from the landing page, and sees what his account looks like to other people viewing it. Next to his profile is a link to edit, which he selects. He is shown the fields that are displayed on his profile, as well as the picture. He selects the major, which currently is set to Computer Science, and changes it to Philosophy. He also clicks the change Profile Image link and uploads an image he just took of himself with the Rasputin like beard he grew the second he declared his major change.
+
+###A Visitor to the Page Wants More Information
+Bob keeps hearing people around campus mention this website Trellis and how awesome it is. He decides to check it out so he hops onto his computer and finds the website. On the top bar near the sign up and log in options is a FAQ/About link. He wants to know more about the site so he clicks the link. It takes him to a page that has answers to all his questions as well as a conspicuously placed 42.
+## User Stories For Supporters:
+
+
 ## User Stories For Supporters:
 
 ### Create Supporter Account:
@@ -64,6 +78,12 @@ Lily is an admin for the Student Support Platform. She has exclusive access to c
 
 ### Admin Discipline:
 Reports have piled up regarding a supporter on the Student Support Platform, Carl, that has been acting unprofessionally. Carl has repeatedly failed to attend appointments, and acts rude to students when he does show up. An admin has decided to temporarily suspend Carl’s supporter status. He goes to the Support Platform website and logs into his administrator account. Using the search bar at the top of the page, he searches for Carl’s account. Once there, he hits the Suspend Supporter Role button and selects the duration. Due to the severity and amount of the reports, Carl has been stripped of Supporter access for nine months.
+
+###Admin Adds a Tag
+Over the last year a brand-new coding language, Pythonscript, has exploded across industry and students have been asking for help with it regarding technical interviews. Bryan is an admin and he knows there are a number of supporters who are masters of Pythonscript, but there is no tag in the system for them to indicate that. He logs onto his admin page and selects the edit tags option from the menu. He is brought to a page that shows all the current tags in the system and a button to add a new tag. He clicks the button and is asked to give the tag a name, where he enters “Pythonscript”. He then hits confirm and the page reloads, showing Pythonscript among the other tags in the system.
+
+###Admin Approves a Supporter Application
+Our heroic admin Bryan received an email that a supporter application had been submitted. He logs into his admin page and goes to the Manage Supporter Applications link from the menu. There he sees the outstanding application from Mike. He clicks on the application and he is shown the details of the account information entered by Mike when he signed up to be a supporter. At the bottom are 3 options, approve, deny, and contact. Normally Bryan would contact the applicant and ask them a bit about what they do and why they want to be a supporter, but Bryan knows Mike is a new professor in CS and hits approve without needing to contact Mike.
 
 
 ### Non-Functional Requirements: Technical Aspects
