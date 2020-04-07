@@ -8,6 +8,8 @@
 
 **Project Manager**: Veronica Gusev
 
+[High Level Design Document](https://drive.google.com/file/d/1-ILDbApbEKZPlUziJL-863caTL8KruhZ/view?usp=sharing)
+
 ## Useful Resources
 * AWS Guide: [Getting Started on Amazon Web Services (AWS)](https://aws.amazon.com/getting-started/)
 * Lambdas Guide: [Getting Started with AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/getting-started.html)
